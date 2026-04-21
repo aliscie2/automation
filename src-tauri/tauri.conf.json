@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/niceandfun/niceandfun/refs/heads/main/schema.json",
+  "productName": "Automation",
+  "version": "0.1.0",
+  "identifier": "com.automation.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "macOSPrivateApi": true,
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "command-bar",
+        "title": "Automation",
+        "width": 680,
+        "height": 420,
+        "center": true,
+        "resizable": false,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "visible": false,
+        "skipTaskbar": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' https://api.groq.com https://api.deepseek.com https://api.github.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:"
+    }
+  },
+  "plugins": {}
+}

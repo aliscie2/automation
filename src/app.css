@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Lighter, higher-contrast palette */
+  --bg: rgba(38, 40, 48, 0.94);
+  --bg-raised: rgba(52, 55, 64, 0.95);
+  --bg-sunken: rgba(28, 29, 35, 0.85);
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+
+  --text: #ffffff;
+  --text-dim: #c5c9d2;
+  --text-faint: #9aa0ac;
+
+  --accent: #c4b5fd;
+  --accent-dim: rgba(196, 181, 253, 0.22);
+
+  --danger: #fca5a5;
+  --success: #86efac;
+  --warn: #fcd34d;
+
+  --radius: 18px;
+  --radius-sm: 10px;
+  --font: "SF Mono", "JetBrains Mono", "Fira Code", monospace;
+
+  --shadow-lift: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px var(--border-strong);
+}
+
+body {
+  background: transparent;
+  font-family: var(--font);
+  color: var(--text);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}

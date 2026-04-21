@@ -1,0 +1,40 @@
+{
+  "identifier": "default",
+  "description": "Default capabilities",
+  "windows": ["command-bar"],
+  "permissions": [
+    "core:default",
+    "core:window:default",
+    "core:window:allow-show",
+    "core:window:allow-hide",
+    "core:window:allow-set-focus",
+    "core:window:allow-center",
+    "global-shortcut:default",
+    "global-shortcut:allow-register",
+    "global-shortcut:allow-unregister",
+    {
+      "identifier": "shell:allow-execute",
+      "allow": [
+        { "name": "peekaboo", "cmd": "peekaboo", "args": true },
+        { "name": "openclaw", "cmd": "openclaw", "args": true },
+        { "name": "sh", "cmd": "sh", "args": true }
+      ]
+    },
+    {
+      "identifier": "shell:allow-spawn",
+      "allow": [
+        { "name": "sh", "cmd": "sh", "args": true }
+      ]
+    },
+    "shell:allow-open",
+    "clipboard-manager:default",
+    "clipboard-manager:allow-read-text",
+    "clipboard-manager:allow-write-text",
+    "dialog:default",
+    "dialog:allow-ask",
+    "dialog:allow-confirm",
+    "dialog:allow-message",
+    "fs:default",
+    "notification:default"
+  ]
+}
